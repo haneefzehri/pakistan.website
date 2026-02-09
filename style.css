@@ -1,0 +1,278 @@
+ 
+        body {
+             font-family: 'Segoe UI', Arial, sans-serif;
+              margin: 0;
+               padding: 0;
+                background-color: #e69e19;
+                 color: #101310;
+                  line-height: 1.6;
+                 }
+
+        header {
+             background: #52b382;
+              color: white; 
+              text-align: center;
+               padding: 40px 0;
+    }
+        .container {
+             max-width: 1000px;
+              margin: 20px auto;
+               padding: 20px; 
+               background: white;
+                border-radius: 10px;
+                 box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+         }
+        h1, h2 {
+             color: #004d26;
+         }
+        
+       
+       .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px; 
+         margin: 20px 0;
+      }
+     .card {
+border: 1px solid #ddd;
+ border-radius: 8px;
+  overflow: hidden;
+   text-align: center;
+    background: #fff;
+     transition: transform 0.3s;
+       }
+        .card:hover {
+ transform: scale(1.05);
+ }
+        .card img {
+             width: 100%;
+              height: 180px; 
+              object-fit: cover;
+ }
+        .card p {
+    padding: 10px;
+    font-weight: bold;
+    margin: 0;
+ }
+.history-box { 
+    background: #e8f5e9;
+     border-left: 5px solid #006633;
+      padding: 15px;
+       margin: 20px 0; 
+       border-radius: 5px;
+ }
+      
+ table { 
+     width: 100%;
+     border-collapse: collapse;
+     margin-top: 20px;
+     }
+        th, td {
+     border: 1px solid #c2d6ca;
+         padding: 12px;
+        text-align: center;
+     }
+        th {
+     background-color: #006633; 
+     color: rgb(9, 187, 68);
+ }
+        tr:nth-child(even) {
+             background-color: #17c93e; }
+        
+ footer { 
+text-align: center;
+padding: 20px; color: #666; 
+ font-size: 0.9em;
+ }
+
+.navbar {
+    background-color: #14a35c !important; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    padding: 1rem 2rem;
+}
+
+
+.navbar-brand {
+    font-weight: 800;
+    color: #006600 !important;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #199e51 !important;
+    margin: 0 10px;
+    transition: all 0.3s ease; 
+    position: relative;
+}
+
+
+.nav-link:hover {
+    color: #006600 !important;
+}
+
+
+.nav-link.active {
+    color: #2b682b !important;
+    font-weight: 700;
+}
+
+
+.nav-link::after {
+   
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: #006600;
+    transition: width 0.3s ease;
+  
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    left: 0;
+    background: #006600;
+}
+
+
+.nav-link.disabled {
+    color: #0da119 !important;
+}
+
+
+  body { font-family: 'Segoe UI', sans-serif; background-color: #a07c34; }
+        
+       
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1622320436400-3486ccf4c0be?q=80&w=1200') no-repeat center center/cover;
+            height: 450px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .ajrak-border {
+            border-top: 10px solid #8B0000; 
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .sindh-card {
+            border: none;
+            transition: 0.3s;
+            background: #8a6d6d;
+            border-bottom: 4px solid #8B0000;
+        }
+
+        .sindh-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(139,0,0,0.2);
+        }
+
+        .city-img {
+            height: 230px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: #4a0000;
+            color: #9c8c8e;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        .sufi-text {
+            color: #8B0000;
+            font-style: italic;
+            font-weight: 600;
+        }
+    
+
+
+         body { font-family: 'Segoe UI', sans-serif; background-color: #fcfcfc; }
+        
+       
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1627915558463-548f07096f4e?q=80&w=1200') no-repeat center center/cover;
+            height: 450px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .history-section {
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            border-right: 6px solid #8B4513; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .spot-card img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .spot-card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .spot-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+
+
+
+         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1599307767316-776533da941c?q=80&w=1200') no-repeat center center/cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .history-card {
+             border-left: 5px solid #006600; 
+             background: rgb(161, 36, 36);
+              padding: 20px;
+               border-radius: 8px;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            }
+        .city-img {
+             height: 250px;
+              object-fit: cover; 
+              border-radius: 10px;
+               margin-bottom: 15px;
+         }
+        footer {
+             background: #006600;
+              color: rgb(70, 35, 35);
+               padding: 20px 0;
+                margin-top: 50px;
+         }
